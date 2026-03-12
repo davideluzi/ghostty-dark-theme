@@ -1,6 +1,7 @@
 # Ghostty Dark Theme for Zed
 
 Theme inspired on Ghostty terminal emulator dark theme for [Zed](https://zed.dev).
+
 A dark theme with fresh pleasant colors and a good contrast, tot too dark nor faded. Ideal for PHP.
 
 ## Screenshots
@@ -11,5 +12,6 @@ A dark theme with fresh pleasant colors and a good contrast, tot too dark nor fa
 
 ## Install
 
-Copy the themes/*.json files from this repo into ~/.config/zed/themes.
+Copy the `themes/*.json` files from this repo into `~/.config/zed/themes`.
+
 Then select your theme via Settings -> Select Theme.
