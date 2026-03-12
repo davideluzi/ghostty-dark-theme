@@ -1,9 +1,7 @@
-[package]
+id = "ghostty-dark"
 name = "Ghostty Dark"
-description = "A dark theme inspired by Ghostty terminal emulator dark theme, with..."
 version = "0.1.0"
-authors = ["Davide Luzi"]
 schema_version = 1
-
-[themes]
-jubby = "themes/ghostty-dark.json"
+authors = ["Davide Luzi"]
+description = "A dark theme inspired by Ghostty terminal emulator dark theme, with pleasant colors and a good contrast. Not too dark nor faded. Ideal for PHP."
+repository = "https://github.com/your-name/my-zed-extension"
