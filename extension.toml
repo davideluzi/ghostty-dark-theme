@@ -1,0 +1,9 @@
+[package]
+name = "Ghostty Dark"
+description = "A dark theme inspired by Ghostty terminal emulator dark theme, with..."
+version = "0.1.0"
+authors = ["Davide Luzi"]
+schema_version = 1
+
+[themes]
+jubby = "themes/ghostty-dark.json"
