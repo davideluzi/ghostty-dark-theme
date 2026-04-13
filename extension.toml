@@ -1,5 +1,5 @@
-id = "ghostty-dark"
-name = "Ghostty Dark"
+id = "ghostty-dark-theme"
+name = "Ghostty Dark Inspired Theme"
 version = "0.1.0"
 schema_version = 1
 authors = ["Davide Luzi"]
